@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- ✅ Allow local development HTTP URLs -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">pillnotify.xyz</domain>
+    </domain-config>
+
+
+    <!-- ⚙️ You can later add HTTPS rules here -->
+</network-security-config>

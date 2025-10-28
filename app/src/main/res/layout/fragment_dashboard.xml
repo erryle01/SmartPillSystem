@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    tools:context=".fragments.DashboardFragment">
+
+    <!-- 🩶 Title Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardDashboardTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="?attr/colorSurface"
+        app:shapeAppearance="@style/ShapeAppearance.BottomRoundedCard"
+        app:strokeColor="@android:color/transparent">
+
+        <TextView
+            android:id="@+id/textDashboardTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Today"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="center_vertical"
+            android:paddingVertical="16dp"
+            android:paddingHorizontal="20dp" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- 📅 RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerReminders"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="80dp" />
+
+    <!-- ➕ Extended Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabAddReminder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:minHeight="60dp"
+        android:minWidth="100dp"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="4dp"
+        app:icon="@drawable/ic_add"
+        app:iconPadding="2dp"
+        app:backgroundTint="@color/start_peach"
+        android:layout_gravity="end"
+        android:layout_margin="24dp" />
+
+
+</LinearLayout>
